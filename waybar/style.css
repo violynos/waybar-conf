@@ -1,0 +1,146 @@
+@import "colors.css";
+
+* {
+    border: 0;
+    opacity: 0.97;
+    padding: 0 0;
+    font-family: "JetBrainsMono NFM SemiBold";
+}
+
+window#waybar {
+    border: 0px solid rgba(0, 0, 0, 0);
+    background-color:transparent;
+    transition-property: background-color;
+    transition-duration: 0s;
+    padding: 0px 0px 0px 0px;
+}
+#workspaces {
+  background-color: transparent;
+  margin: 0px 0px;
+  border-radius: 12px;
+  padding: 0;
+  opacity: 0.8;
+  transition: all 150ms ease-in-out;
+}
+tooltip {
+  background: @med;
+  border: 1px solid @light;
+  font-family: "FiraCode Nerd Font";
+}
+.waybar-weather {
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.waybar-weather.hot {
+    color: #a91313;
+}
+
+.waybar-weather.cold {
+    color: #5fa4ec;
+}
+
+.waybar-weather.rain,
+.waybar-weather.snow,
+.waybar-weather.smoke {
+    animation-name: blink-condition;
+    animation-duration: 1s;
+}
+
+#clock, #window, #grouptools {
+  margin: 2px 2px 2px 2px;
+  border-radius: 15px;
+  border: 1px solid @med;
+  background: @dark;
+  color: @white; 
+  padding: 0px 10px 0px 10px;
+}
+
+#grouptools {
+	padding: 0px 0px 0px 0px; 
+	border: none;
+}
+
+.modules-right {
+  margin: 2px 5px 2px 5px;
+  color: @white;
+  border-radius: 15px;
+  border: 1px solid @light;
+  background-color: @dark;
+  padding: 0px 10px 0px 10px;
+}
+#custom-screenrecorder {
+  padding: 0px 10px 0px 5px;
+}
+#backlight {
+  padding: 0px 5px 0px 5px;
+}
+#battery {
+  padding: 0px 8px 0px 0px;
+}
+#battery.warning {
+  color: @yellow;
+}
+#battery.critical {
+  color: @red;
+}
+
+#battery.charging {
+	color: @green;
+}
+
+.modules-left {
+  margin: 2px 0px 2px 5px;
+  border-radius: 15px;
+  border: 1px solid @dark;
+  background-color: @dark;
+  padding: 0px 5px 0px 5px;
+}
+
+#cpu, #custom-pacman, #custom-weather, #network {
+  padding: 0px 5px 0px 5px;
+}
+
+#workspaces button * {
+
+	font-family: "JetBrainsMono NFM ExtraBold";
+}
+
+#workspaces button {
+    box-shadow: none;
+    text-shadow: none;
+    padding: 0px;
+    border-radius: 8px;
+    margin-left: 0px;
+    padding-left: 2px;
+    color: @light;
+    padding-right: 2px;
+    margin-right: 0px;
+    animation: ws_normal 20s ease-in-out 1;
+
+}
+
+#workspaces button.hover {
+    background: @dark;
+    color: @light;
+    animation: ws_hover 10s ease-in-out 1;
+    transition: all 0.3s cubic-bezier(.15,-0.68,.18,1.682);
+}
+
+#workspaces button.active {
+    font-weight:900;
+    color: @dark;
+    border-radius:  15pt;
+    margin-left: 0px;
+    padding-left: 4px;
+    padding-right: 4px;
+    margin-right: 0px;
+    animation: ws_active 10s ease-in-out 1;
+    transition: all 0.4s cubic-bezier(.15,-0.68,.18,1.682);
+}
+
+#workspaces button.visible{
+	color: @dark;
+	background: @light;
+}
